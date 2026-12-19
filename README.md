@@ -1,6 +1,6 @@
 # ☀️ Solar Smart Home Advisor
 
-An AI-powered web application built with **Streamlit** and **Gemini RAG** that helps homeowners calculate their connected load, PV solar array size, inverter capacity, and battery backup requirements—with practical, context-aware guidance.
+An AI-powered web application built with **Streamlit** and **Gemini RAG** that helps homeowners calculate their connected load, PV solar array size, inverter capacity, and battery backup requirements; with practical, context-aware guidance.
 
 ## Features
 - **Appliances Manager:** Editable table to input home appliances, wattage, daily usage hours, duty factor, and critical backup flags.
@@ -13,20 +13,24 @@ An AI-powered web application built with **Streamlit** and **Gemini RAG** that h
 - Google Gemini API (RAG)
 
 ## Local Setup
-1. Clone the repository:
+
+1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/MT513-Web/solar-smart-home-advisor.git
    cd solar-smart-home-advisor
    ```
-2. Install dependencies:
 
+2. **Install dependencies:**
    ```bash
-pip install -r requirements.txt
-Add your Gemini API key in a .env file:
-  ```
-Code snippet
-GEMINI_API_KEY=your_api_key_here
-Run the app:
+   pip install -r requirements.txt
+   ```
 
-Bash
-streamlit run app.py
+3. **Add your Gemini API key in a `.env` file:**
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+4. **Run the app:**
+   ```bash
+   streamlit run app.py
+   ```
