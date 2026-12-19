@@ -1,0 +1,40 @@
+Solar System Types in Pakistan:
+1. On-Grid (Grid-Tied) System:
+- Best for homes with low load shedding and high monthly electricity bills.
+- Uses Net Metering to export extra daytime solar power back to the grid (WAPDA/DISCOs like LESCO, K-Electric, IESCO).
+- Does not include batteries, so it turns off during grid outages for safety.
+- Approximate cost: PKR 130,000 to PKR 150,000 per kW.
+
+2. Hybrid Solar System:
+- Best for areas with frequent load shedding or where backup power is needed at night.
+- Works with both batteries (Lithium-ion or tubular) and net metering.
+- Approximate cost: PKR 175,000 to PKR 210,000 per kW depending on battery type and capacity.
+
+3. Off-Grid Solar System:
+- Completely independent from the utility grid.
+- Suitable for remote or rural areas without grid connections.
+
+Solar Panel Sizing and Types:
+- N-Type Bifacial panels (550W to 600W) are the most popular in Pakistan due to high efficiency (21%–22.8%) and better performance in hot summer weather.
+- Peak sun hours in Pakistan typically range from 4.5 to 5.5 hours per day (e.g., Karachi ~5.5, Multan ~5.4, Lahore ~5.0, Islamabad ~4.8).
+- Rule of thumb: A 5kW system produces roughly 20–25 kWh (units) per day in summer and 15–18 kWh in winter, saving around 550–700 units per month.
+- A 10kW system produces roughly 1,100–1,400 units per month and can run 2–3 inverter ACs along with normal home load.
+
+Battery Selection Guide:
+- Lithium-ion (LiFePO4): 3000–6000 cycles, fast charging, compact, 5–10 year warranty, higher upfront cost.
+- Tubular Lead-Acid: 800–1200 cycles, requires distilled water maintenance, lower upfront cost, 1–2 year warranty.
+
+Net Metering Requirements (Pakistan):
+- Minimum system size is typically 5kW (3-phase meter connection required for standard residential net metering).
+- Process takes 4 to 8 weeks through an AEDB-certified solar installer.
+- Exported units are adjusted against imported units (off-peak vs peak tariff rules apply).
+
+Maintenance & Efficiency Tips:
+- Clean panels every 1 to 2 weeks with plain water (early morning or evening) to remove dust; dust can reduce output by 15%–25%.
+- Panels should face True South at a tilt angle roughly equal to your city's latitude (around 25°–33° in Pakistan).
+- Keep inverters in a cool, shaded, and well-ventilated spot to prevent derating in summer.
+- Run heavy appliances (iron, washing machine, water pump) during peak sunlight hours (10 AM to 3 PM) to maximize self-consumption.
+
+Payback Period:
+- With electricity rates around PKR 45–65 per unit, most residential solar systems in Pakistan pay for themselves within 2.5 to 4 years.
+- Solar panels usually come with a 25-year performance warranty.
